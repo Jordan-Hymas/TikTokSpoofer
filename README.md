@@ -1,5 +1,7 @@
 # TikTok Downloader
 
+![TikTok](assets/TikTok.png)
+
 Downloads TikTok videos from a URL list as `.mp4` files. Spoofs browser headers (User-Agent + Referer) to bypass restrictions and grab the best available quality.
 
 ## Requirements
@@ -70,3 +72,9 @@ If downloads start failing, your cookies have expired. Re-export:
 ```bash
 yt-dlp --cookies-from-browser chrome --cookies cookies.txt "https://www.tiktok.com"
 ```
+
+## Notes
+
+- **`urls.txt` is gitignored** — create it manually and paste TikTok URLs in one per line. It is not included in the repo.
+- **`COOKIES_BROWSER`** defaults to `firefox`. If you use Chrome or Safari, change it to `"chrome"` or `"safari"` in `main.py`, or just drop an exported `cookies.txt` in the project folder and it will be used automatically.
+- **`yt-dlp` and `ffmpeg` must be installed** before running — `pip install yt-dlp` and `brew install ffmpeg` (macOS).
