@@ -1,0 +1,28 @@
+# Claude Code
+.claude/
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Media output
+media/
+Downloads/
+TempStorage/
+*.mp4
+*.mov
+*.m4a
+*.webm
+*.mkv
+
+# Operational
+urls.txt
+cookies.txt
